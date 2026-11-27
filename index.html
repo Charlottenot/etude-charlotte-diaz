@@ -57,11 +57,16 @@ if(location.hash&&location.hash.length>1){
 <meta property="og:title" content="Notaire à Roanne (42) — Me Charlotte Diaz, successeur de Me Yves Suchet">
 <meta property="og:description" content="Notaire à Roanne, en Auvergne-Rhône-Alpes : achat et vente immobilière, règlement de succession, donation, testament, entreprise. Maître Charlotte Diaz succède à Maître Yves Suchet — l'étude poursuit son activité au 5 rue Paul Bert.">
 <meta property="og:type" content="website">
+<!-- Carte de visite pour Google (27/11/2026) : "sameAs" relie le site à la fiche
+     notaires.fr et à la Chambre, "founder" présente Maître Diaz. Google comprend
+     que la fiche Google, l'annuaire et ce site parlent de la même étude. -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Notary",
+  "@id": "https://www.diaz-roanne.notaires.fr/#etude",
   "name": "SELAS Charlotte DIAZ Notaire",
+  "legalName": "Charlotte DIAZ Notaire",
   "alternateName": ["Étude Notariale Charlotte Diaz", "Étude de Maître Yves Suchet", "Office notarial Suchet", "Étude Suchet — Roanne"],
   "description": "Étude notariale à Roanne (Loire). Maître Charlotte Diaz succède à Maître Yves Suchet à la tête de l'office du 5 rue Paul Bert. Immobilier, successions, droit de la famille et des entreprises, à Roanne, dans le Roannais et à Saint-Germain-Lespinasse.",
   "url": "https://www.diaz-roanne.notaires.fr/",
@@ -96,7 +101,23 @@ if(location.hash&&location.hash.length>1){
     }
   ],
   "areaServed": ["Roanne", "Roannais", "Riorges", "Mably", "Le Coteau", "Villerest", "Saint-Germain-Lespinasse", "Loire", "Auvergne-Rhône-Alpes"],
-  "priceRange": "€€"
+  "priceRange": "€€",
+  "sameAs": [
+    "https://www.notaires.fr/fr/office/selas-charlotte-diaz-notaire",
+    "https://cin-lyon.notaires.fr/office/selas-charlotte-diaz-notaire/"
+  ],
+  "founder": {
+    "@type": "Person",
+    "@id": "https://www.diaz-roanne.notaires.fr/#charlotte-diaz",
+    "name": "Charlotte Diaz",
+    "honorificPrefix": "Maître",
+    "jobTitle": "Notaire à Roanne",
+    "worksFor": { "@id": "https://www.diaz-roanne.notaires.fr/#etude" },
+    "sameAs": [
+      "https://www.notaires.fr/fr/notaire/charlotte-diaz",
+      "https://www.linkedin.com/in/charlotte-diaz-6a757a159/"
+    ]
+  }
 }
 </script>
 <!-- Favicon : la plume de l'Étude dans l'onglet du navigateur (22/07/2026) -->
