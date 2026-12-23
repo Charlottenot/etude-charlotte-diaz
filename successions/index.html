@@ -48,43 +48,147 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Notary",
-  "name": "SELAS Charlotte DIAZ Notaire",
-  "alternateName": ["Étude Notariale Charlotte Diaz", "Étude de Maître Yves Suchet", "Office notarial Suchet", "Étude Suchet — Roanne"],
-  "description": "Étude notariale à Roanne (Loire). Maître Charlotte Diaz succède à Maître Yves Suchet à la tête de l'office du 5 rue Paul Bert. Immobilier, successions, droit de la famille et des entreprises, à Roanne, dans le Roannais et à Saint-Germain-Lespinasse.",
-  "url": "https://www.diaz-roanne.notaires.fr/",
-  "image": "https://www.diaz-roanne.notaires.fr/assets/partage.jpg",
-  "telephone": "+33477713307",
-  "email": "c.diaz@notaires.fr",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "5 rue Paul Bert",
-    "addressLocality": "Roanne",
-    "postalCode": "42300",
-    "addressRegion": "Auvergne-Rhône-Alpes",
-    "addressCountry": "FR"
-  },
-  "geo": {
-    "@type": "GeoCoordinates",
-    "latitude": 46.0343,
-    "longitude": 4.0701
-  },
-  "openingHoursSpecification": [
+  "@graph": [
     {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"],
-      "opens": "10:00",
-      "closes": "12:00"
+      "@type": "Notary",
+      "@id": "https://www.diaz-roanne.notaires.fr/#etude",
+      "name": "SELAS Charlotte DIAZ Notaire",
+      "legalName": "Charlotte DIAZ Notaire",
+      "alternateName": [
+        "Étude Notariale Charlotte Diaz",
+        "Étude de Maître Yves Suchet",
+        "Office notarial Suchet",
+        "Étude Suchet — Roanne"
+      ],
+      "description": "Office notarial à Roanne (Loire) : immobilier, patrimoine et famille, entreprise. Maître Charlotte Diaz a succédé à Maître Yves Suchet en octobre 2026, après avoir exercé au sud de Lyon et dans l'Ouest lyonnais. L'Étude, héritière d'une longue tradition notariale, reçoit au 5 rue Paul Bert.",
+      "url": "https://www.diaz-roanne.notaires.fr/",
+      "image": "https://www.diaz-roanne.notaires.fr/assets/partage.jpg",
+      "telephone": "+33477713307",
+      "email": "c.diaz@notaires.fr",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "5 rue Paul Bert",
+        "addressLocality": "Roanne",
+        "postalCode": "42300",
+        "addressRegion": "Auvergne-Rhône-Alpes",
+        "addressCountry": "FR"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 46.040796,
+        "longitude": 4.069742
+      },
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday"
+          ],
+          "opens": "09:00",
+          "closes": "18:00"
+        }
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "Accueil téléphonique",
+        "telephone": "+33477713307",
+        "availableLanguage": "French",
+        "hoursAvailable": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday"
+            ],
+            "opens": "10:00",
+            "closes": "12:00"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday"
+            ],
+            "opens": "14:00",
+            "closes": "17:00"
+          }
+        ]
+      },
+      "areaServed": [
+        "Roanne",
+        "Roannais",
+        "Riorges",
+        "Mably",
+        "Le Coteau",
+        "Villerest",
+        "Saint-Germain-Lespinasse",
+        "Loire",
+        "Auvergne-Rhône-Alpes"
+      ],
+      "knowsAbout": [
+        "Achat et vente immobilière",
+        "Règlement de succession",
+        "Donation",
+        "Testament",
+        "Contrat de mariage",
+        "PACS",
+        "Droit de l'entreprise",
+        "Cession de fonds de commerce",
+        "SCI"
+      ],
+      "priceRange": "€€",
+      "hasMap": "https://www.google.com/maps?cid=13393599547853697810",
+      "sameAs": [
+        "https://www.notaires.fr/fr/office/selas-charlotte-diaz-notaire",
+        "https://cin-lyon.notaires.fr/office/selas-charlotte-diaz-notaire/"
+      ],
+      "founder": {
+        "@id": "https://www.diaz-roanne.notaires.fr/#charlotte-diaz"
+      }
     },
     {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": ["Monday","Tuesday","Thursday","Friday"],
-      "opens": "14:00",
-      "closes": "17:00"
+      "@type": "Person",
+      "@id": "https://www.diaz-roanne.notaires.fr/#charlotte-diaz",
+      "name": "Charlotte Diaz",
+      "honorificPrefix": "Maître",
+      "jobTitle": "Notaire à Roanne",
+      "description": "Notaire à Roanne, successeur de Maître Yves Suchet. Elle a auparavant exercé au sud de Lyon et dans l'Ouest lyonnais.",
+      "worksFor": {
+        "@id": "https://www.diaz-roanne.notaires.fr/#etude"
+      },
+      "sameAs": [
+        "https://www.notaires.fr/fr/notaire/charlotte-diaz",
+        "https://www.linkedin.com/in/charlotte-diaz-6a757a159/"
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Accueil",
+          "item": "https://www.diaz-roanne.notaires.fr/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Successions",
+          "item": "https://www.diaz-roanne.notaires.fr/successions/"
+        }
+      ]
     }
-  ],
-  "areaServed": ["Roanne", "Roannais", "Riorges", "Mably", "Le Coteau", "Villerest", "Saint-Germain-Lespinasse", "Loire", "Auvergne-Rhône-Alpes"],
-  "priceRange": "€€"
+  ]
 }
 </script>
 <!-- Favicon : la plume de l'Étude dans l'onglet du navigateur (22/07/2026) -->
