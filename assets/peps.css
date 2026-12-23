@@ -1,0 +1,57 @@
+/* ══════════════════════════════════════════════════════════════════════
+   LE PEPS — 23/12/2026, demande de Charlotte : « apporte un peu de peps »
+   ──────────────────────────────────────────────────────────────────────
+   Aucun texte n'est changé. On fait seulement ressortir les couleurs que
+   les rubriques avaient déjà (bleu, vert, prune, ardoise).
+
+   POUR TOUT ANNULER : retirer, dans les cinq pages, la ligne qui charge
+   assets/peps.css. Rien d'autre n'est touché.
+   ══════════════════════════════════════════════════════════════════════ */
+
+/* 1 · L'ACCUEIL PLUS LUMINEUX, et le bouton principal en doré */
+.hero-photo{filter:brightness(.92) saturate(1.2)}
+.hero-overlay{background:
+  linear-gradient(90deg,rgba(13,26,37,.93),rgba(13,26,37,.7) 46%,rgba(13,26,37,.08)),
+  linear-gradient(0deg,rgba(13,26,37,.55),transparent 55%)}
+.hero .btn-primary{background:#E3C28C;border-color:#E3C28C;color:#16202E}
+.hero .btn-primary:hover{background:#F0D6A8;border-color:#F0D6A8;color:#16202E}
+
+/* 2 · LES QUATRE CARTES, chacune à la couleur de sa rubrique */
+.help-card{--c1:#143070;--c2:#1C42A0;--teinte:#EEF2FB;
+  background:linear-gradient(180deg,var(--teinte),#fff 72%);border-top:4px solid var(--c2);overflow:hidden}
+.help-card[data-route="successions"]{--c1:#1D453C;--c2:#2A6A58;--teinte:#EBF4F0}
+.help-card[data-route="famille"]{--c1:#873744;--c2:#A8495A;--teinte:#FAEEF0}
+.help-card[data-route="entreprises"]{--c1:#2A4254;--c2:#3F6480;--teinte:#EDF2F6}
+.help-card .ic{width:50px;height:50px;border-radius:12px;color:#fff;
+  background:linear-gradient(140deg,var(--c1),var(--c2));box-shadow:0 8px 18px -10px var(--c1)}
+.help-card .ic svg{width:27px;height:27px}
+.help-card::after{color:var(--c2);transition:transform .3s,color .3s}
+.help-card::before{display:block;background:linear-gradient(140deg,var(--c1),var(--c2))}
+.help-card:hover{border-color:var(--c1);transform:translateY(-6px);box-shadow:0 18px 34px -16px var(--c1)}
+.help-card:hover::before{opacity:1}
+.help-card:hover .hct,.help-card:hover::after{color:#fff}
+.help-card:hover .hcs{color:rgba(255,255,255,.88)}
+.help-card:hover .ic{background:rgba(255,255,255,.18);color:#fff;box-shadow:none}
+.help-card:hover::after{transform:translate(3px,-3px)}
+
+/* 3 · LES DEUX LIENS PRATIQUES deviennent de vrais petits boutons */
+.home-shortcuts a{text-decoration:none;border:1px solid #C6A571;border-radius:999px;
+  padding:10px 22px;background:#fff;color:#16202E;font-weight:600;transition:background .3s}
+.home-shortcuts a:hover{background:#F5E9D3}
+
+/* 4 · LES PHOTOS EN COULEUR (elles étaient en noir et blanc) */
+.domain-photo img,.ex-photo img,.aside-photo img,.news-top img{filter:saturate(1.08) contrast(1.02)}
+.domain-photo:hover img,.ex-photo:hover img,.aside-photo:hover img,.news-card:hover .news-top img{
+  filter:saturate(1.15) contrast(1.03);transform:scale(1.025)}
+.domain-photo,.ex-photo,.aside-photo,.news-top{overflow:hidden}
+
+/* 5 · MOINS DE VIDE en bas de l'accueil */
+.help{padding-bottom:44px}
+.transmission{margin-bottom:1rem}
+
+@media(max-width:680px){
+  .help-card .ic{width:44px;height:44px}
+  .home-shortcuts a{padding:10px 16px}
+  /* sur téléphone, le texte passe sur toute la photo : voile plus dense */
+  .hero-overlay{background:linear-gradient(90deg,rgba(13,26,37,.93),rgba(13,26,37,.8) 60%,rgba(13,26,37,.6))}
+}
