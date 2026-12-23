@@ -55,3 +55,10 @@
   /* sur téléphone, le texte passe sur toute la photo : voile plus dense */
   .hero-overlay{background:linear-gradient(90deg,rgba(13,26,37,.93),rgba(13,26,37,.8) 60%,rgba(13,26,37,.6))}
 }
+
+/* 6 · ACTUALITÉS : quand il ne reste que 2 cartes sur la dernière ligne, elles sont centrées */
+@media(min-width:1025px){
+  .news-grid{grid-template-columns:repeat(6,1fr)}
+  .news-grid>.news-card{grid-column:span 2}
+  .news-grid>.news-card:nth-child(3n+1):nth-last-child(2){grid-column:2/span 2}
+}
