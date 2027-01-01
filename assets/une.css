@@ -40,7 +40,7 @@
 .article-repere b{display:block;font-family:var(--serif);font-size:2rem;font-weight:600;line-height:1.1;color:#2B375F;margin-bottom:.5rem}
 .article-repere span{display:block;font-size:.96rem;line-height:1.55;color:var(--ink-soft)}
 .article-video{max-width:520px;margin:1.6rem auto 2rem}
-.article-video video{display:block;width:100%;height:auto;aspect-ratio:1/1;border-radius:14px;box-shadow:var(--shadow-md);background:#FFE9B8}
+.article-video video{display:block;margin:0 auto;width:min(100%,max(180px,calc(100vh - 150px)));width:min(100%,max(180px,calc(100svh - 150px)));height:auto;aspect-ratio:1/1;border-radius:14px;box-shadow:var(--shadow-md);background:#FFE9B8}
 .article-video figcaption{margin-top:.8rem;text-align:center;font-size:.92rem;line-height:1.5;color:var(--ink-soft)}
 .article-video small{display:block;margin-top:.35rem;font-size:.76rem;line-height:1.45}
 .article-video small a{color:inherit;text-decoration:underline}
