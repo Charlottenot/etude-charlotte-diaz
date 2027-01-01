@@ -184,7 +184,7 @@ header.nav{z-index:200}
 }
 
 
-/* ─── 2 · LE BANDEAU DES ARCHIVES DE 1595 ──────────────────────────────
+/* ─── 2 · LE BANDEAU DE L'HISTOIRE (1758) ──────────────────────────────
    Une bande pleine largeur, un vieux registre en fond, une date.
    C'est le trésor de l'Étude : personne ne peut le copier. */
 
@@ -230,7 +230,7 @@ header.nav{z-index:200}
 
 
 /* ─── 5 · LES CHIFFRES QUI COMPTENT ────────────────────────────────────
-   Trois chiffres, qui se mettent à défiler quand on arrive dessus. */
+   Deux chiffres, qui se mettent à défiler quand on arrive dessus. */
 
 .chiffres{
   display:grid;grid-template-columns:repeat(3,1fr);
@@ -239,6 +239,7 @@ header.nav{z-index:200}
   border-bottom:1px solid rgba(198,165,113,.28);
   padding:2.6rem 0;
 }
+.chiffres-deux{grid-template-columns:repeat(2,1fr);max-width:640px}
 .chiffre{text-align:center;padding:0 1rem;position:relative}
 .chiffre + .chiffre::before{
   content:"";position:absolute;left:0;top:14%;bottom:14%;width:1px;
@@ -260,7 +261,7 @@ header.nav{z-index:200}
 .sec:not(.dark) .chiffre-lb{color:var(--ink-soft)}
 
 @media(max-width:680px){
-  .chiffres{grid-template-columns:1fr;gap:2.2rem;padding:2rem 0}
+  .chiffres,.chiffres-deux{grid-template-columns:1fr;gap:2.2rem;padding:2rem 0}
   .chiffre + .chiffre::before{
     left:22%;right:22%;top:-1.1rem;bottom:auto;width:auto;height:1px;
     background:linear-gradient(90deg,transparent,rgba(198,165,113,.35),transparent);
