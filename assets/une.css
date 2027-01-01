@@ -43,7 +43,7 @@
 .article-encadre p{margin:0}
 .article-sources{margin-top:2.8rem;padding-top:1.3rem;border-top:1px solid var(--line)}
 .article-sources p{font-size:.9rem;line-height:1.65}
-.article-sources a{text-decoration:underline;text-underline-offset:3px}
+.article-sources a,.article li a{text-decoration:underline;text-underline-offset:3px}
 
 @media(max-width:1024px){
   .une{grid-template-columns:auto 1fr;gap:22px 28px}
