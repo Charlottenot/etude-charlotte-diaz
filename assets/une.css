@@ -18,6 +18,7 @@
 .une-cat{display:block;font-size:.74rem;font-weight:700;letter-spacing:.15em;text-transform:uppercase;color:#E3C28C;margin-bottom:.5rem}
 .une-titre{display:block;font-family:var(--serif);font-size:1.75rem;font-weight:600;line-height:1.18;margin-bottom:.5rem}
 .une-texte{display:block;font-size:.98rem;line-height:1.6;color:rgba(255,255,255,.86)}
+.une-age{display:block;color:#fff;font-size:1.06rem;margin-bottom:.15rem}
 .une-lire{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 24px;border-radius:6px;
   background:#E3C28C;color:#16202E;font-weight:700;font-size:.92rem;white-space:nowrap}
 .une:hover .une-lire{background:#F0D6A8}
